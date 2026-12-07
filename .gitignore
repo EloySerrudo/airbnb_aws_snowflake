@@ -2,9 +2,16 @@
 __pycache__/
 *.py[oc]
 build/
+src/
 dist/
 wheels/
 *.egg-info
 
 # Virtual environments
 .venv
+.vscode/
+
+# dbt
+target/
+logs/
+seeds/
