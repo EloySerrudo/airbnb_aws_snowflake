@@ -1,0 +1,9 @@
+snapshots:
+    - name: dim_listings
+      relation: ref('listings')
+      config:
+        database: AIRBNB
+        schema: gold
+        unique_key: listing_id
+        strategy: timestamp
+        updated_at: created_at
