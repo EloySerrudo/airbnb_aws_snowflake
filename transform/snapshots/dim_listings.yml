@@ -1,3 +1,4 @@
+# The timestamp strategy can capture a listing change only when its source clock advances.
 snapshots:
     - name: dim_listings
       relation: ref('listings')

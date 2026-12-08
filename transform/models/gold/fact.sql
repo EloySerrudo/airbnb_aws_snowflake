@@ -27,6 +27,7 @@
     }
 ] %}
 
+{# Only the OBT supplies rows. Listing capacity and host response rate repeat across bookings. #}
 SELECT
     {{ configs[0]['columns'] | join(', ') }}
 FROM

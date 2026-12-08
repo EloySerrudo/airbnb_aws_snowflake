@@ -5,6 +5,7 @@
     )
 }}
 
+{# Round the nightly subtotal before adding the two per-booking fees. #}
 SELECT 
     booking_id,
     listing_id,

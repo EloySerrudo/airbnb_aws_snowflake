@@ -1,3 +1,4 @@
+# A status change with the original booking creation time does not advance the snapshot clock.
 snapshots:
     - name: dim_bookings
       relation: ref('bookings')

@@ -1,5 +1,6 @@
 {{ config(materialized='incremental', unique_key='host_id') }}
 
+{# Keep the numeric response rate alongside its reporting band. Exact boundary values fall into the lower band. #}
 SELECT
     host_id,
     REPLACE(host_name, ' ', '-') AS host_name,

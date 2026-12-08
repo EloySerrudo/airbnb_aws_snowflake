@@ -1,3 +1,4 @@
+# A new host version requires a later created_at for the same host_id.
 snapshots:
     - name: dim_hosts
       relation: ref('hosts')

@@ -1,5 +1,6 @@
 {{ config(materialized = 'ephemeral') }}
 
+{# The booking-based OBT includes only booked listings and can repeat a listing across reservations. #}
 WITH listings as (
     SELECT
         listing_id,

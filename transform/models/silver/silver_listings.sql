@@ -1,5 +1,6 @@
 {{ config(materialized='incremental', unique_key='listing_id') }}
 
+{# Keep the nightly price for calculations and derive a separate band for grouping listings. #}
 SELECT
     listing_id,
     host_id,

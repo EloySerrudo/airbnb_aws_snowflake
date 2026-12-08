@@ -2,6 +2,7 @@
 
 SELECT *
 FROM  {{ source('staging', 'bookings') }}
+{# New reservations must arrive with a creation time later than the last loaded batch. #}
 {% if is_incremental() %}
 WHERE CREATED_AT > (
     SELECT COALESCE(MAX(CREATED_AT), '1900-01-01') 

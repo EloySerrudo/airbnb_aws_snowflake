@@ -2,6 +2,7 @@
 -- 'Parameterized pipeline'. Se usan los nombres de las tablas con
 -- Asteriscos, porque solo *, devuelve todas las columnas de todas las tablas
 -- y en dbt run, no debe haber columnas repetidas.
+{# Bookings drive the left joins. Listing and host keys must each match at most one row to preserve booking grain. #}
 {% set configs = [
     {
         "table": "AIRBNB.silver.silver_bookings",
